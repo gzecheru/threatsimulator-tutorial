@@ -1,0 +1,202 @@
+{
+  "main": {
+    "id": "da8598aa312d3e7f",
+    "type": "split",
+    "children": [
+      {
+        "id": "14f5415e9bfe2a2a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4afcdd408b5a5790",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "agent-deployment.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "agent-deployment"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8309a736ac1323fd",
+    "type": "split",
+    "children": [
+      {
+        "id": "78b9312f5d14057e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "530d9cffb3026532",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "82608212a0bdfd8e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d26e3b8cab127caa",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "458f9d7437bb93ae",
+    "type": "split",
+    "children": [
+      {
+        "id": "d89fda7593839101",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c8fcc0a450585854",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "agent-deployment.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for agent-deployment"
+            }
+          },
+          {
+            "id": "b4d7b50d1523c729",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "agent-deployment.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from agent-deployment"
+            }
+          },
+          {
+            "id": "9383e60752030ff6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "85aa6293cb17e766",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "22b1d721d8b63a02",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "agent-deployment.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of agent-deployment"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "4afcdd408b5a5790",
+  "lastOpenFiles": [
+    "images/zalando_logo.png",
+    "images/ygrene_logo.png",
+    "images/workiva_logo.png",
+    "images/wink_logo.png",
+    "images/woorank_logo.png",
+    "images/win10-rdp-sample-connect.png",
+    "images/welcome-pan-2.png",
+    "images/wikimedia_logo.png",
+    "images/wheel.svg",
+    "images/welcome-pan-1.png",
+    "images/web_browser_exploits_33.png",
+    "images/favicon.ico",
+    "images"
+  ]
+}
